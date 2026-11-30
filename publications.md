@@ -60,6 +60,7 @@ every line can start with "1." and the list numbers itself automatically.
 
 ## Conference Proceedings
 
+1. **S100 Calcium Binding Protein P (S100P) as Potential Biomarker in Biliary Tract Cancer (BTC)**. L. Guidouh, **Andrea Bonicelli**, M. Farshchain, M. Manni, A. Spallanzani, F. Gelsomino, L. Di Marco, P. Carotenuto, M. Dominici, M. Salati (2026). Annals of Oncology, 37 (Suppl.), S556 - e-Poster (492eP).
 1. **Exploring the World of “Touch DNA” and “Touch Microbiome”: One-Shot DNA Collection and Extraction.** Michele DiNunzio, Sarah Gino, **Andrea Bonicelli**, Noemi Procopio (2025). 77th Annual Scientific Meeting of the American Academy of Forensic Science (AAFS). Baltimore, Maryland - Oral presentation.
 1. **Investigating Flunitrazepam’s Influence on Calliphora Vicina (Diptera: Calliphoridae) Growth and Its Impact on Microbiome Diversity.** Lavinia Iancu, Noemi Procopio, **Andrea Bonicelli**, Ranjana Mosby (2025). 77th Annual Scientific Meeting of the American Academy of Forensic Science (AAFS). Baltimore, Maryland - Oral presentation.
 1. **Differential Biochemical Decomposition in Single and Mass Grave Deposition.** **Andrea Bonicelli**, Nengi Ogbanga, Danny Wescott, Timothy Gocha, Hayley Mickleburgh, Noemi Procopio (2025). 77th Annual Scientific Meeting of the American Academy of Forensic Science (AAFS). Baltimore, Maryland - Oral presentation.
