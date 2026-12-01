@@ -51,7 +51,7 @@ permalink: /experience/
 - *06/2024*
   **Artificial Intelligence in Research - high-throughput computing for data analysis** - BEST Health Research Institute, University of Lancashire
 - *05/2022*
-  **[LC-MS based metabolomics and metabolite identification]([https://www.birmingham.ac.uk/facilities/metabolomics-training-centre/courses/2022/lc-ms-based-metabolomics-and-metabolite-identification](https://www.birmingham.ac.uk/facilities/metabolomics-training-centre/courses/2022/lc-ms-based-metabolomics-and-metabolite-identification))** - Birmingham Metabolomics Training Centre
+  **[LC-MS based metabolomics and metabolite identification](https://www.birmingham.ac.uk/facilities/birmingham-metabolomics-training-centre)** - Birmingham Metabolomics Training Centre
 - *11/2021*
   **[Hands-on Data Analysis for Metabolic Profiling](https://www.imperial.ac.uk/imperial-international-phenome-training-centre/courses/hands-on-lc-ms-for-metabolic-profiling/)** - National Phenome Centre, Imperial College London
 - *05/2021*
