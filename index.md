@@ -22,4 +22,3 @@ Postdoctoral Researcher in Bioinformatics · Telethon Institute of Genetics and 
 ## Contact
 
 - [a.bonicelli@tigem.it](mailto:a.bonicelli@tigem.it) - Telethon Institute of Genetics and Medicine
-- [Abonicelli1@lancashire.ac.uk](mailto:Abonicelli1@lancashire.ac.uk) - University of Lancashire
